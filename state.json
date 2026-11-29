@@ -1,21 +1,6 @@
 {
-  "balance": 1013.7698639215167,
+  "balance": 1009.5041542589897,
   "positions": [
-    {
-      "coin": "ZEC",
-      "pair": "ZECUSDT",
-      "side": "short",
-      "entry": 722.975,
-      "qty": 0.202125,
-      "sl": 743.051,
-      "tp": 642.673,
-      "riskUsd": 4.06,
-      "atr": 13.3837,
-      "bias": 35,
-      "rsi1h": 41,
-      "openedAt": "2026-11-28T11:30:06.494Z",
-      "source": "Binance Spot"
-    },
     {
       "coin": "ONDO",
       "pair": "ONDOUSDT",
@@ -44,6 +29,21 @@
       "bias": 67,
       "rsi1h": 62.8,
       "openedAt": "2026-11-29T14:44:05.767Z",
+      "source": "Binance Spot"
+    },
+    {
+      "coin": "HYPE",
+      "pair": "HYPEUSDT",
+      "side": "long",
+      "entry": 64.873,
+      "qty": 3.20635,
+      "sl": 63.6136,
+      "tp": 69.9105,
+      "riskUsd": 4.04,
+      "atr": 0.839587,
+      "bias": 69,
+      "rsi1h": 62.7,
+      "openedAt": "2026-11-29T15:44:17.462Z",
       "source": "Binance Spot"
     }
   ],
@@ -207,23 +207,39 @@
       "net": -4.3628,
       "r": -1.07,
       "balance": 1013.77
+    },
+    {
+      "coin": "ZEC",
+      "pair": "ZECUSDT",
+      "side": "short",
+      "openedAt": "2026-11-28T11:30:06.494Z",
+      "closedAt": "2026-11-29T15:44:12.170Z",
+      "entry": 722.975,
+      "exit": 743.2,
+      "qty": 0.202125,
+      "sl": 743.051,
+      "tp": 642.673,
+      "reason": "SL",
+      "net": -4.2657,
+      "r": -1.05,
+      "balance": 1009.5
     }
   ],
   "daily": {
     "date": "2026-11-29",
-    "realizedPnl": 3.7100580933121323
+    "realizedPnl": -0.5556515692148789
   },
   "startedAt": "2026-11-24T11:17:11.769Z",
   "halted": false,
   "haltReason": null,
-  "lastRun": "2026-11-29T15:29:28.133Z",
+  "lastRun": "2026-11-29T15:44:21.152Z",
   "lastIndicators": {
     "BTC": {
-      "price": 59927.6,
-      "bias": 46,
+      "price": 60010.86,
+      "bias": 61,
       "rsi1h": 60.1,
-      "rsi1m": 49.3,
-      "chg1h": 0.43,
+      "rsi1m": 57.2,
+      "chg1h": -0.04,
       "ema9": 59304.5,
       "ema21": 59312.4,
       "ema50": 59566.4,
@@ -238,11 +254,11 @@
       "noiseDown": false
     },
     "ETH": {
-      "price": 1659.36,
-      "bias": 59,
+      "price": 1662.03,
+      "bias": 62,
       "rsi1h": 56.8,
-      "rsi1m": 52.7,
-      "chg1h": 0.47,
+      "rsi1m": 57.7,
+      "chg1h": -0.03,
       "ema9": 1642.59,
       "ema21": 1643.96,
       "ema50": 1654.61,
@@ -257,11 +273,11 @@
       "noiseDown": false
     },
     "BNB": {
-      "price": 551.99,
-      "bias": 38,
+      "price": 552.71,
+      "bias": 59,
       "rsi1h": 55.5,
-      "rsi1m": 41,
-      "chg1h": -0.04,
+      "rsi1m": 57.1,
+      "chg1h": -0.32,
       "ema9": 549.779,
       "ema21": 550.155,
       "ema50": 551.446,
@@ -276,11 +292,11 @@
       "noiseDown": false
     },
     "ENA": {
-      "price": 0.1006,
-      "bias": 59,
+      "price": 0.1007,
+      "bias": 58,
       "rsi1h": 53.6,
-      "rsi1m": 52.3,
-      "chg1h": 0.7,
+      "rsi1m": 51.2,
+      "chg1h": -0.2,
       "ema9": 0.0994303,
       "ema21": 0.099829,
       "ema50": 0.100668,
@@ -295,11 +311,11 @@
       "noiseDown": false
     },
     "ONDO": {
-      "price": 0.2815,
-      "bias": 70,
+      "price": 0.2814,
+      "bias": 62,
       "rsi1h": 51.5,
-      "rsi1m": 61.9,
-      "chg1h": 1.22,
+      "rsi1m": 53.4,
+      "chg1h": 0.39,
       "ema9": 0.276625,
       "ema21": 0.278386,
       "ema50": 0.281239,
@@ -314,11 +330,11 @@
       "noiseDown": false
     },
     "XAU": {
-      "price": 3658.45,
-      "bias": 61,
+      "price": 3658.57,
+      "bias": 59,
       "rsi1h": 64.9,
-      "rsi1m": 58,
-      "chg1h": 0.09,
+      "rsi1m": 55.7,
+      "chg1h": 0,
       "ema9": 3651.68,
       "ema21": 3650.03,
       "ema50": 3640.5,
@@ -333,11 +349,11 @@
       "noiseDown": false
     },
     "SHIB": {
-      "price": 0.00000363,
-      "bias": 67,
+      "price": 0.00000364,
+      "bias": 69,
       "rsi1h": 62.1,
-      "rsi1m": 56.4,
-      "chg1h": 1.4,
+      "rsi1m": 61.3,
+      "chg1h": 0.83,
       "ema9": 0.00000355179,
       "ema21": 0.00000355726,
       "ema50": 0.00000358353,
@@ -352,11 +368,11 @@
       "noiseDown": false
     },
     "PENGU": {
-      "price": 0.004367,
-      "bias": 78,
+      "price": 0.004362,
+      "bias": 67,
       "rsi1h": 56.1,
-      "rsi1m": 69.8,
-      "chg1h": 2.08,
+      "rsi1m": 58,
+      "chg1h": 0.93,
       "ema9": 0.00424692,
       "ema21": 0.00425876,
       "ema50": 0.0043042,
@@ -371,11 +387,11 @@
       "noiseDown": false
     },
     "SUI": {
-      "price": 0.6638,
-      "bias": 64,
+      "price": 0.6655,
+      "bias": 65,
       "rsi1h": 57.6,
-      "rsi1m": 53.8,
-      "chg1h": 0.99,
+      "rsi1m": 58.8,
+      "chg1h": 0.44,
       "ema9": 0.652012,
       "ema21": 0.65326,
       "ema50": 0.658349,
@@ -390,11 +406,11 @@
       "noiseDown": false
     },
     "XPL": {
-      "price": 0.04626,
-      "bias": 67,
+      "price": 0.04628,
+      "bias": 63,
       "rsi1h": 54.4,
-      "rsi1m": 57.6,
-      "chg1h": 1.18,
+      "rsi1m": 55.3,
+      "chg1h": 0.65,
       "ema9": 0.0456591,
       "ema21": 0.0456799,
       "ema50": 0.045968,
@@ -409,11 +425,11 @@
       "noiseDown": false
     },
     "PUMP": {
-      "price": 0.002636,
-      "bias": 73,
+      "price": 0.002635,
+      "bias": 63,
       "rsi1h": 60.8,
-      "rsi1m": 63.6,
-      "chg1h": 1.62,
+      "rsi1m": 51.6,
+      "chg1h": 0.38,
       "ema9": 0.00256627,
       "ema21": 0.00255926,
       "ema50": 0.00256295,
@@ -428,11 +444,11 @@
       "noiseDown": false
     },
     "PYTH": {
-      "price": 0.04586,
-      "bias": 59,
+      "price": 0.04633,
+      "bias": 75,
       "rsi1h": 50.3,
-      "rsi1m": 51.3,
-      "chg1h": 0.68,
+      "rsi1m": 69.3,
+      "chg1h": 0.76,
       "ema9": 0.0455066,
       "ema21": 0.0457371,
       "ema50": 0.0465499,
@@ -447,11 +463,11 @@
       "noiseDown": false
     },
     "ZEC": {
-      "price": 737.83,
-      "bias": 70,
+      "price": 743.79,
+      "bias": 75,
       "rsi1h": 58.1,
-      "rsi1m": 58.1,
-      "chg1h": 1.44,
+      "rsi1m": 60.3,
+      "chg1h": 1.38,
       "ema9": 719.775,
       "ema21": 720.089,
       "ema50": 725.205,
@@ -466,11 +482,11 @@
       "noiseDown": false
     },
     "ASTER": {
-      "price": 0.4971,
-      "bias": 61,
+      "price": 0.4983,
+      "bias": 70,
       "rsi1h": 53,
-      "rsi1m": 57.1,
-      "chg1h": 0.1,
+      "rsi1m": 70.3,
+      "chg1h": 0.2,
       "ema9": 0.493998,
       "ema21": 0.494015,
       "ema50": 0.495451,
@@ -485,11 +501,11 @@
       "noiseDown": false
     },
     "JUP": {
-      "price": 0.2425,
-      "bias": 63,
+      "price": 0.2436,
+      "bias": 68,
       "rsi1h": 59.1,
-      "rsi1m": 53.7,
-      "chg1h": 1.04,
+      "rsi1m": 62.8,
+      "chg1h": 0.25,
       "ema9": 0.23786,
       "ema21": 0.23777,
       "ema50": 0.238774,
@@ -504,11 +520,11 @@
       "noiseDown": false
     },
     "HYPE": {
-      "price": 64.64,
+      "price": 64.86,
       "bias": 69,
       "rsi1h": 62.7,
-      "rsi1m": 58.2,
-      "chg1h": 1.3,
+      "rsi1m": 59.7,
+      "chg1h": 0.81,
       "ema9": 63.0118,
       "ema21": 62.8442,
       "ema50": 62.9032,
@@ -523,11 +539,11 @@
       "noiseDown": false
     },
     "WCT": {
-      "price": 0.02696,
-      "bias": 66,
+      "price": 0.0271,
+      "bias": 71,
       "rsi1h": 44.9,
-      "rsi1m": 54.9,
-      "chg1h": 1.54,
+      "rsi1m": 60.9,
+      "chg1h": 1.27,
       "ema9": 0.0266704,
       "ema21": 0.0271652,
       "ema50": 0.0277121,
@@ -542,11 +558,11 @@
       "noiseDown": false
     },
     "SOMI": {
-      "price": 0.1116,
-      "bias": 38,
+      "price": 0.112,
+      "bias": 61,
       "rsi1h": 51.9,
-      "rsi1m": 39.2,
-      "chg1h": -0.27,
+      "rsi1m": 58.4,
+      "chg1h": -0.09,
       "ema9": 0.110378,
       "ema21": 0.110802,
       "ema50": 0.11279,
