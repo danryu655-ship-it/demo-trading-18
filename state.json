@@ -1050,7 +1050,7 @@
   "startedAt": "2026-11-24T11:17:11.769Z",
   "halted": true,
   "haltReason": "DAILY-LOSS-LIMIT",
-  "lastRun": "2026-12-09T23:13:51.992Z",
+  "lastRun": "2026-12-09T23:28:52.846Z",
   "lastIndicators": {
     "BTC": {
       "price": 50251.89,
