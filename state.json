@@ -1400,14 +1400,14 @@
   "startedAt": "2026-11-24T11:17:11.769Z",
   "halted": false,
   "haltReason": null,
-  "lastRun": "2026-12-14T21:29:31.560Z",
+  "lastRun": "2026-12-14T21:44:30.345Z",
   "lastIndicators": {
     "BTC": {
-      "price": 46389.74,
-      "bias": 39,
+      "price": 46350.91,
+      "bias": 36,
       "rsi1h": 36.9,
-      "rsi1m": 47.1,
-      "chg1h": -0.3,
+      "rsi1m": 40.1,
+      "chg1h": -0.56,
       "ema9": 46771.8,
       "ema21": 47025.3,
       "ema50": 47347.5,
@@ -1422,11 +1422,11 @@
       "noiseDown": true
     },
     "ETH": {
-      "price": 1423.81,
-      "bias": 47,
+      "price": 1423.34,
+      "bias": 36,
       "rsi1h": 34.4,
-      "rsi1m": 47.3,
-      "chg1h": -0.82,
+      "rsi1m": 42.2,
+      "chg1h": -0.89,
       "ema9": 1447.56,
       "ema21": 1456.93,
       "ema50": 1463.86,
@@ -1441,11 +1441,11 @@
       "noiseDown": true
     },
     "BNB": {
-      "price": 439.93,
-      "bias": 55,
+      "price": 439.82,
+      "bias": 41,
       "rsi1h": 33.9,
-      "rsi1m": 53.7,
-      "chg1h": -0.23,
+      "rsi1m": 46.1,
+      "chg1h": -0.38,
       "ema9": 444.041,
       "ema21": 445.824,
       "ema50": 447.571,
@@ -1460,11 +1460,11 @@
       "noiseDown": true
     },
     "ENA": {
-      "price": 0.1005,
-      "bias": 66,
+      "price": 0.1002,
+      "bias": 45,
       "rsi1h": 36.9,
-      "rsi1m": 60.3,
-      "chg1h": 0.7,
+      "rsi1m": 48.1,
+      "chg1h": 0.5,
       "ema9": 0.101468,
       "ema21": 0.101834,
       "ema50": 0.101045,
@@ -1479,11 +1479,11 @@
       "noiseDown": true
     },
     "ONDO": {
-      "price": 0.2076,
-      "bias": 55,
+      "price": 0.2066,
+      "bias": 31,
       "rsi1h": 29.8,
-      "rsi1m": 50.2,
-      "chg1h": 0,
+      "rsi1m": 31.5,
+      "chg1h": -0.39,
       "ema9": 0.211031,
       "ema21": 0.212758,
       "ema50": 0.214578,
@@ -1498,10 +1498,10 @@
       "noiseDown": true
     },
     "XAU": {
-      "price": 3646.23,
-      "bias": 36,
+      "price": 3646.02,
+      "bias": 38,
       "rsi1h": 32.9,
-      "rsi1m": 37.2,
+      "rsi1m": 40.6,
       "chg1h": -0.14,
       "ema9": 3656.94,
       "ema21": 3670.66,
@@ -1517,11 +1517,11 @@
       "noiseDown": false
     },
     "SHIB": {
-      "price": 0.00000319,
-      "bias": 59,
+      "price": 0.00000318,
+      "bias": 38,
       "rsi1h": 31.7,
-      "rsi1m": 55.1,
-      "chg1h": 0.31,
+      "rsi1m": 41,
+      "chg1h": -0.31,
       "ema9": 0.00000322118,
       "ema21": 0.00000324067,
       "ema50": 0.00000324931,
@@ -1536,11 +1536,11 @@
       "noiseDown": true
     },
     "PENGU": {
-      "price": 0.003074,
-      "bias": 65,
+      "price": 0.003062,
+      "bias": 39,
       "rsi1h": 28.6,
-      "rsi1m": 61.3,
-      "chg1h": 0.59,
+      "rsi1m": 40,
+      "chg1h": 0.1,
       "ema9": 0.00312749,
       "ema21": 0.00317187,
       "ema50": 0.0032069,
@@ -1555,11 +1555,11 @@
       "noiseDown": true
     },
     "SUI": {
-      "price": 0.5593,
-      "bias": 54,
+      "price": 0.5586,
+      "bias": 38,
       "rsi1h": 26.7,
-      "rsi1m": 50.6,
-      "chg1h": -0.39,
+      "rsi1m": 41.3,
+      "chg1h": -0.16,
       "ema9": 0.56995,
       "ema21": 0.574429,
       "ema50": 0.578266,
@@ -1574,11 +1574,11 @@
       "noiseDown": true
     },
     "XPL": {
-      "price": 0.02512,
-      "bias": 48,
+      "price": 0.02513,
+      "bias": 38,
       "rsi1h": 37.6,
-      "rsi1m": 55.7,
-      "chg1h": -1.8,
+      "rsi1m": 45,
+      "chg1h": -0.99,
       "ema9": 0.025983,
       "ema21": 0.0261604,
       "ema50": 0.0259151,
@@ -1593,11 +1593,11 @@
       "noiseDown": true
     },
     "PUMP": {
-      "price": 0.002347,
-      "bias": 63,
+      "price": 0.002336,
+      "bias": 39,
       "rsi1h": 28.3,
-      "rsi1m": 59.3,
-      "chg1h": 0.3,
+      "rsi1m": 39.2,
+      "chg1h": 0.56,
       "ema9": 0.00241533,
       "ema21": 0.00243532,
       "ema50": 0.00242754,
@@ -1612,11 +1612,11 @@
       "noiseDown": true
     },
     "PYTH": {
-      "price": 0.04097,
-      "bias": 70,
+      "price": 0.0408,
+      "bias": 44,
       "rsi1h": 36.2,
-      "rsi1m": 71.2,
-      "chg1h": 0.74,
+      "rsi1m": 45,
+      "chg1h": 0.37,
       "ema9": 0.0414121,
       "ema21": 0.0416201,
       "ema50": 0.0416562,
@@ -1631,11 +1631,11 @@
       "noiseDown": true
     },
     "ZEC": {
-      "price": 661.61,
+      "price": 660.75,
       "bias": 57,
       "rsi1h": 15.6,
-      "rsi1m": 55.5,
-      "chg1h": 0.62,
+      "rsi1m": 53.1,
+      "chg1h": 1.06,
       "ema9": 688.258,
       "ema21": 700.989,
       "ema50": 714.36,
@@ -1650,11 +1650,11 @@
       "noiseDown": true
     },
     "ASTER": {
-      "price": 0.3846,
-      "bias": 56,
+      "price": 0.3843,
+      "bias": 39,
       "rsi1h": 25.9,
-      "rsi1m": 49.9,
-      "chg1h": 0.13,
+      "rsi1m": 40.9,
+      "chg1h": -0.08,
       "ema9": 0.388301,
       "ema21": 0.391324,
       "ema50": 0.393855,
@@ -1669,11 +1669,11 @@
       "noiseDown": false
     },
     "JUP": {
-      "price": 0.1926,
-      "bias": 62,
+      "price": 0.1911,
+      "bias": 31,
       "rsi1h": 25.9,
-      "rsi1m": 60.1,
-      "chg1h": 0.26,
+      "rsi1m": 32.2,
+      "chg1h": -0.26,
       "ema9": 0.195746,
       "ema21": 0.198065,
       "ema50": 0.199346,
@@ -1688,11 +1688,11 @@
       "noiseDown": true
     },
     "HYPE": {
-      "price": 61.93,
-      "bias": 61,
+      "price": 61.75,
+      "bias": 40,
       "rsi1h": 49.7,
-      "rsi1m": 56.3,
-      "chg1h": 0.32,
+      "rsi1m": 41.4,
+      "chg1h": 0.41,
       "ema9": 62.029,
       "ema21": 61.8072,
       "ema50": 61.3799,
@@ -1707,11 +1707,11 @@
       "noiseDown": true
     },
     "WCT": {
-      "price": 0.02384,
-      "bias": 70,
+      "price": 0.02386,
+      "bias": 74,
       "rsi1h": 31.1,
-      "rsi1m": 73.8,
-      "chg1h": 0.13,
+      "rsi1m": 76.9,
+      "chg1h": 0.25,
       "ema9": 0.0241499,
       "ema21": 0.0243425,
       "ema50": 0.0244407,
@@ -1726,11 +1726,11 @@
       "noiseDown": true
     },
     "SOMI": {
-      "price": 0.1455,
-      "bias": 67,
+      "price": 0.146,
+      "bias": 71,
       "rsi1h": 51.1,
-      "rsi1m": 63.9,
-      "chg1h": 0.21,
+      "rsi1m": 66.5,
+      "chg1h": 0.83,
       "ema9": 0.145244,
       "ema21": 0.144488,
       "ema50": 0.143412,
@@ -1745,11 +1745,11 @@
       "noiseDown": true
     },
     "RIVER": {
-      "price": 0.8986265027533759,
-      "bias": 68,
+      "price": 0.8872154486906009,
+      "bias": 38,
       "rsi1h": 41.5,
-      "rsi1m": 63.2,
-      "chg1h": 0.76,
+      "rsi1m": 42.6,
+      "chg1h": -0.55,
       "ema9": 0.882877,
       "ema21": 0.908476,
       "ema50": 0.94704,
@@ -1764,11 +1764,11 @@
       "noiseDown": false
     },
     "EVAA": {
-      "price": 0.541335421665505,
-      "bias": 43,
+      "price": 0.543382776772388,
+      "bias": 47,
       "rsi1h": 38.9,
-      "rsi1m": 53.1,
-      "chg1h": -2.87,
+      "rsi1m": 49.6,
+      "chg1h": 0.2,
       "ema9": 0.545905,
       "ema21": 0.559716,
       "ema50": 0.58943,
@@ -1783,13 +1783,7 @@
       "noiseDown": true
     }
   },
-  "dataErrors": [
-    {
-      "coin": "EVAA",
-      "error": "Semua sumber gagal: GeckoTerminal DEX h1: HTTP 429 {\"status\":{\"error_code\":429,\"error_message\":\"You've exceeded the Rate Limit. Please visit https://www.coingecko.com/en/a | GeckoTerminal DEX: data 1 jam kurang",
-      "rateLimited": true
-    }
-  ],
+  "dataErrors": [],
   "config": {
     "coins": [
       "BTCUSDT",
